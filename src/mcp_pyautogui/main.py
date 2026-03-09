@@ -23,7 +23,7 @@ def type_text(text: str) -> bool:
         return False
 
 @server.tool()
-def move_to(x, y) -> bool:
+def move_to(x: int, y: int) -> bool:
     """Move the mouse to the given (x, y) coordinates. Returns true if success, else false."""
     try:
         pyautogui.moveTo(x, y, duration=2.0)
